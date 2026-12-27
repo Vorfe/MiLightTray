@@ -1,0 +1,26 @@
+# Note: python-miio==0.5.12 is installed with --no-deps to skip unmaintained
+# netifaces==0.11.0 (no Windows Python 3.12 prebuilt wheel, not needed for LAN control).
+# Install command:
+#   pip install --no-deps python-miio==0.5.12
+#   pip install -r requirements.txt
+
+PyYAML>=5,<7
+appdirs>=1,<2
+attrs
+click>=8
+construct>=2.10.56,<3.0.0
+croniter>=1
+cryptography>=35
+defusedxml>=0.7,<1
+pytz
+tqdm>=4,<5
+zeroconf>=0,<1
+
+pystray>=0.19.5
+Pillow>=10
+requests>=2.31
+pycryptodome>=3.20
+qrcode>=7.4
+
+# Build-time only
+pyinstaller>=6.0

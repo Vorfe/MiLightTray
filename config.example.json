@@ -1,0 +1,8 @@
+{
+  "name": "显示器挂灯",
+  "ip": "",
+  "token": "",
+  "model": "",
+  "auto_turn_on": true,
+  "hotkey": "Ctrl+Alt+L"
+}
